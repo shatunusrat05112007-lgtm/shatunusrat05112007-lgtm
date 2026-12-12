@@ -4,9 +4,9 @@ You are a professional GitHub README writer and technical documentation expert.
 Create a clean, modern, attractive, and professional `README.md` file for my personal portfolio website.
 
 ### Personal Information
-- **Name:** Shetun Nusrat Bithi
+- **Name:** Shatu Nusrat Bithi
 - **University:** Sher-e-Bangla Agricultural University (SAU)
-- **Department:** Fisheries
+- **Department:** Fisheries and Marine Science
 - **Academic Level:** 1st Year, 2nd Semester
 - **Location:** Rangpur, Bangladesh
 - **Career Goal:** To become a BCS Cadre Officer
